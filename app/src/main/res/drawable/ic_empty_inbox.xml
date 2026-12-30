@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Envelope with padlock overlay — empty inbox state -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Envelope body -->
+    <path
+        android:pathData="M32,76 L32,180 L208,180 L208,76 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Envelope V-fold -->
+    <path
+        android:pathData="M32,76 L120,148 L208,76"
+        android:strokeColor="#000000"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Padlock body (bottom-right corner, partially overlapping envelope) -->
+    <path
+        android:pathData="M148,148 L148,196 L200,196 L200,148 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="#000000"
+        android:fillAlpha="0.08" />
+
+    <path
+        android:pathData="M148,148 L148,196 L200,196 L200,148 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Padlock shackle -->
+    <path
+        android:pathData="M159,148 L159,130 A15,15 0 0,1 189,130 L189,148"
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Keyhole circle -->
+    <path
+        android:pathData="M174,162 A6,6 0 1,0 174.01,162"
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Keyhole stem -->
+    <path
+        android:pathData="M174,168 L174,182"
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+
+</vector>

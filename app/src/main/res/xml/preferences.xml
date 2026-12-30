@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/pref_category_security">
+
+        <ListPreference
+            android:key="auto_lock_seconds"
+            android:title="@string/pref_auto_lock_title"
+            android:summary="%s"
+            android:entries="@array/auto_lock_entries"
+            android:entryValues="@array/auto_lock_values"
+            android:defaultValue="60" />
+
+        <SwitchPreferenceCompat
+            android:key="biometrics_enabled"
+            android:title="@string/pref_biometrics_title"
+            android:summary="@string/pref_biometrics_summary"
+            android:defaultValue="true" />
+
+        <Preference
+            android:key="change_pin"
+            android:title="@string/pref_change_pin_title"
+            android:summary="@string/pref_change_pin_summary" />
+
+        <Preference
+            android:key="default_sms_app"
+            android:title="@string/pref_default_sms_title"
+            android:summary="@string/pref_default_sms_summary" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_category_appearance">
+
+        <ListPreference
+            android:key="theme"
+            android:title="@string/pref_theme_title"
+            android:summary="%s"
+            android:entries="@array/theme_entries"
+            android:entryValues="@array/theme_values"
+            android:defaultValue="system" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_category_account">
+
+        <Preference
+            android:key="logout"
+            android:title="@string/logout" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_category_about">
+
+        <Preference
+            android:key="app_version"
+            android:title="@string/pref_version_title"
+            app:isPreferenceVisible="true"
+            android:selectable="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_inbox">
+
+    <fragment
+        android:id="@+id/nav_inbox"
+        android:name="com.shadowvault.ui.inbox.InboxFragment"
+        android:label="@string/nav_inbox" />
+
+    <fragment
+        android:id="@+id/nav_call_logs"
+        android:name="com.shadowvault.ui.calllog.CallLogsFragment"
+        android:label="@string/nav_call_logs" />
+
+    <fragment
+        android:id="@+id/nav_contacts"
+        android:name="com.shadowvault.ui.contacts.ProtectedContactsFragment"
+        android:label="@string/protected_contacts" />
+
+    <fragment
+        android:id="@+id/nav_message_thread"
+        android:name="com.shadowvault.ui.inbox.MessageThreadFragment"
+        android:label="@string/nav_message_thread">
+        <argument
+            android:name="contactId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_contact_call_history"
+        android:name="com.shadowvault.ui.calllog.ContactCallHistoryFragment"
+        android:label="@string/nav_call_logs">
+        <argument
+            android:name="contactId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.shadowvault.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings" />
+
+</navigation>

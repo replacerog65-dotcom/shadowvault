@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filled shield with keyhole cutout — app logo -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Shield fill (evenOdd so keyhole is transparent) -->
+    <path
+        android:pathData="M120,20 L200,52 L200,124 C200,168 120,220 120,220 C120,220 40,168 40,124 L40,52 Z
+                          M120,100 A16,16 0 1,0 120.01,100
+                          M120,116 L114,144 L126,144 Z"
+        android:fillColor="#000000"
+        android:fillType="evenOdd" />
+
+    <!-- Shield outline -->
+    <path
+        android:pathData="M120,20 L200,52 L200,124 C200,168 120,220 120,220 C120,220 40,168 40,124 L40,52 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+</vector>

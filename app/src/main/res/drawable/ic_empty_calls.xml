@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phone handset with shield overlay — empty call logs state -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Phone handset -->
+    <path
+        android:pathData="M72,44 C60,44 48,56 48,68 C48,164 76,196 88,200 C92,202 136,202 152,200
+                          C164,198 172,188 172,176 L172,156 C172,148 164,140 156,140
+                          L136,140 C128,140 120,148 120,156 L120,160
+                          C112,158 104,148 98,140 C90,130 82,118 80,108 L84,108
+                          C92,108 100,100 100,92 L100,72 C100,64 92,44 72,44 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Shield (top-right) -->
+    <path
+        android:pathData="M172,44 L200,54 L200,90 C200,114 172,130 172,130 C172,130 144,114 144,90 L144,54 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="#000000"
+        android:fillAlpha="0.08" />
+
+    <path
+        android:pathData="M172,44 L200,54 L200,90 C200,114 172,130 172,130 C172,130 144,114 144,90 L144,54 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Shield checkmark -->
+    <path
+        android:pathData="M161,84 L170,94 L185,74"
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+
+</vector>

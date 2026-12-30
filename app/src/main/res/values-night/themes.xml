@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ShadowVault" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sv_blue</item>
+        <item name="colorPrimaryVariant">@color/sv_navy</item>
+        <item name="colorSecondary">@color/sv_blue</item>
+        <item name="colorOnPrimary">@color/sv_on_primary</item>
+        <item name="colorSurface">@color/sv_surface_dark</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.ShadowVault.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.ShadowVault.MediumComponent</item>
+    </style>
+
+    <style name="Theme.ShadowVault" parent="Base.Theme.ShadowVault" />
+
+    <style name="ShapeAppearance.ShadowVault.SmallComponent" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.ShadowVault.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Bubble.Received" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">4dp</item>
+        <item name="cornerSizeTopRight">16dp</item>
+        <item name="cornerSizeBottomRight">16dp</item>
+        <item name="cornerSizeBottomLeft">16dp</item>
+    </style>
+</resources>

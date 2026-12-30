@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Typography scale — ShadowVault uses Material3 defaults (Roboto).
+        Display / Headline / Title  → sans-serif (Roboto Regular)
+        Body                        → sans-serif (Roboto Regular)
+        Label                       → sans-serif-medium (Roboto Medium)
+        All scales inherit from TextAppearance.Material3.*
+    -->
+
+    <style name="TextAppearance.ShadowVault.Label" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

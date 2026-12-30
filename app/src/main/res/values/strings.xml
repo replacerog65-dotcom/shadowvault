@@ -1,0 +1,170 @@
+
+
+<resources>
+    <string name="app_name">ShadowVault</string>
+    <string name="tagline">Your conversations, protected.</string>
+
+    <!-- Login -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="no_account_register">Don\'t have an account? Register</string>
+    <string name="password_reset_sent">Password reset email sent.</string>
+
+    <!-- Register -->
+    <string name="create_account">Create account</string>
+    <string name="password_requirements">Minimum 8 characters</string>
+    <string name="back">Back</string>
+
+    <!-- PIN -->
+    <string name="pin_setup">Set your vault PIN</string>
+    <string name="pin_confirm">Confirm your vault PIN</string>
+    <string name="vault_locked">Vault locked</string>
+    <string name="use_biometric">Use biometric</string>
+    <string name="use_pin">Use PIN</string>
+    <string name="biometric_title">Unlock ShadowVault</string>
+    <string name="biometric_subtitle">Use your fingerprint or face</string>
+    <string name="lockout_countdown">Try again in %ds</string>
+
+    <!-- Dashboard -->
+    <string name="logout">Logout</string>
+    <string name="settings">Settings</string>
+    <string name="status_protected">Protected</string>
+
+    <!-- Navigation -->
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_call_logs">Call Logs</string>
+    <string name="nav_message_thread">Thread</string>
+
+    <!-- Inbox -->
+    <string name="inbox_empty_title">No protected messages yet</string>
+    <string name="inbox_empty_body">Add a protected contact to get started</string>
+    <string name="inbox_go_to_contacts">Go to Contacts</string>
+
+    <!-- Message compose -->
+    <string name="hint_message_compose">Message…</string>
+    <string name="send_message_cd">Send message</string>
+    <string name="permission_send_sms_rationale">ShadowVault needs SMS permission to send messages to protected contacts.</string>
+
+    <!-- Message context -->
+    <string name="action_copy">Copy</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Thread actions -->
+    <string name="action_call">Call</string>
+    <string name="action_delete_conversation">Delete conversation</string>
+    <string name="error_send_failed">Message failed to send</string>
+    <string name="thread_tap_retry">Tap to retry</string>
+
+    <!-- Call logs -->
+    <string name="call_logs_coming_soon">Call log tracking — coming soon</string>
+    <string name="call_filter_all">All</string>
+    <string name="call_filter_incoming">Incoming</string>
+    <string name="call_filter_outgoing">Outgoing</string>
+    <string name="call_filter_missed">Missed</string>
+    <string name="call_logs_empty_title">No protected call logs yet</string>
+    <string name="call_logs_empty_body">Calls from protected contacts will appear here</string>
+    <string name="call_log_delete_confirm">Delete this call log entry?</string>
+    <string name="call_type_description">Call type</string>
+    <string name="missed_call_count">%d missed</string>
+    <string name="stat_total">Total</string>
+    <string name="call_summary_delete_confirm">Delete all vault call records for this contact?</string>
+    <string name="call_history_delete_all_confirm">Delete all calls for this contact?</string>
+    <string name="call_empty_all">No calls yet</string>
+    <string name="call_empty_incoming">No incoming calls</string>
+    <string name="call_empty_outgoing">No outgoing calls</string>
+    <string name="call_empty_missed">No missed calls</string>
+
+    <!-- Settings -->
+    <string name="nav_settings">Settings</string>
+    <string name="pref_category_security">Security</string>
+    <string name="pref_category_appearance">Appearance</string>
+    <string name="pref_category_account">Account</string>
+    <string name="pref_category_about">About</string>
+    <string name="pref_auto_lock_title">Auto-lock</string>
+    <string name="pref_biometrics_title">Biometric unlock</string>
+    <string name="pref_biometrics_summary">Use fingerprint or face to unlock</string>
+    <string name="pref_change_pin_title">Change PIN</string>
+    <string name="pref_change_pin_summary">Update your vault PIN</string>
+    <string name="pref_default_sms_title">Default SMS app</string>
+    <string name="pref_default_sms_summary">Required to hide protected messages from your normal Messages app</string>
+    <string name="default_sms_already">ShadowVault is already your default SMS app</string>
+    <string name="pref_theme_title">Theme</string>
+    <string name="pref_version_title">Version</string>
+
+    <!-- Permissions (Phase 4) -->
+    <string name="permission_outgoing_call_rationale">ShadowVault needs outgoing call access to log calls to protected contacts.</string>
+
+    <!-- Accessibility -->
+    <string name="pin_dots_description">PIN entry: %1$d of %2$d digits entered</string>
+    <string name="numpad_digit">Digit %1$d</string>
+    <string name="numpad_delete">Delete digit</string>
+    <string name="message_content_description">Message received at %1$s: %2$s</string>
+    <string name="message_sent_description">Message sent at %1$s: %2$s</string>
+    <string name="avatar_description">%1$s avatar</string>
+
+    <!-- Google Sign-In -->
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="or_divider">or</string>
+    <string name="error_google_sign_in_failed">Google sign-in failed. Please try again.</string>
+    <string name="error_no_google_account">No Google account found on this device.</string>
+    <!-- Replace the value below with the Web client ID from Firebase Console -->
+    <!-- Firebase Console → Project Settings → Your apps → Web client ID -->
+    <string name="google_web_client_id">733719269059-arbcrl22njk1iipaf5b5rnpml6774ec9.apps.googleusercontent.com</string>
+
+    <!-- Errors -->
+    <string name="error_email_required">Email is required</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_invalid_email">Enter a valid email address</string>
+    <string name="error_password_too_short">Password must be at least 8 characters</string>
+    <string name="error_passwords_do_not_match">Passwords do not match</string>
+    <string name="error_phone_required">Phone number is required</string>
+    <string name="error_invalid_phone">Enter a valid phone number in E.164 format</string>
+
+    <!-- Protected Contacts -->
+    <string name="protected_contacts">Protected Contacts</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="delete_contact">Delete contact</string>
+    <string name="no_contacts_title">No protected contacts yet</string>
+    <string name="no_contacts_body">Add a contact to start protecting their messages</string>
+    <string name="add_protected_contact">Add protected contact</string>
+    <string name="contact_added">Contact added</string>
+    <string name="hint_display_name">Display name (optional)</string>
+    <string name="hint_phone_number">Phone number (+255…)</string>
+    <string name="pick_from_contacts">Pick from contacts</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Notifications -->
+    <string name="notification_new_message_title">New protected message</string>
+    <string name="notification_new_message_text">Tap to open ShadowVault</string>
+    <string name="notification_vault_monitor_text">ShadowVault is protecting your conversations</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_sms_title">Send and receive privately</string>
+    <string name="onboarding_sms_body">ShadowVault intercepts messages from your protected contacts and lets you reply — all without anything appearing in your default SMS app.</string>
+    <string name="onboarding_sms_button">Grant SMS access</string>
+    <string name="onboarding_calls_title">Private call history</string>
+    <string name="onboarding_calls_body">Grant call log access so ShadowVault can detect calls from protected contacts and keep them out of your phone\'s default history.</string>
+    <string name="onboarding_calls_button">Grant call access</string>
+    <string name="onboarding_battery_title">Keep ShadowVault running</string>
+    <string name="onboarding_battery_body">To reliably intercept messages in the background, add ShadowVault to your battery optimization whitelist.</string>
+    <string name="onboarding_battery_button">Open battery settings</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_done">Done</string>
+
+    <!-- Permission rationales -->
+    <string name="permission_sms_rationale">ShadowVault needs SMS permission to intercept messages from protected contacts.</string>
+    <string name="permission_call_log_rationale">ShadowVault needs call log access to track calls from protected contacts.</string>
+    <string name="permission_write_call_log_rationale">ShadowVault needs write access to call logs to remove calls from protected contacts from your phone\'s default history.</string>
+    <string name="permission_contacts_rationale">Allows picking contacts from your address book.</string>
+    <string name="permission_notifications_rationale">Allows ShadowVault to notify you of new protected messages.</string>
+
+    <!-- Call count plural -->
+    <plurals name="call_count">
+        <item quantity="one">%d call</item>
+        <item quantity="other">%d calls</item>
+    </plurals>
+</resources>

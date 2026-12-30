@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "733719269059",
+    "project_id": "shadowvault-29a08",
+    "storage_bucket": "shadowvault-29a08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+
+        "mobilesdk_app_id": "1:733719269059:android:7aa117cd0eda68e1e89c76",
+        "android_client_info": {
+          "package_name": "com.shadowvault"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "733719269059-mclthjr4o7eqfidu036r2ssc0b8sbo97.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.shadowvault",
+            "certificate_hash": "b3f1f724212c4a84733acb7164b8ff4099ef62b3"
+          }
+        },
+        {
+          "client_id": "733719269059-arbcrl22njk1iipaf5b5rnpml6774ec9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZucepAdSn_8vYrKRIQEQtO2kkXc9_Pwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "733719269059-arbcrl22njk1iipaf5b5rnpml6774ec9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
